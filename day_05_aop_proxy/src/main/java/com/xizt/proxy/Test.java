@@ -1,9 +1,4 @@
-package com.xizt;
-
-import com.xizt.proxy.MyInvocationHandler;
-import com.xizt.proxy.ProxytUtil;
-
-import java.lang.reflect.InvocationHandler;
+package com.xizt.proxy;
 
 public class Test {
     public static void main(String[] args) {

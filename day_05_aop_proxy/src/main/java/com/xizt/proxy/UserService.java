@@ -1,4 +1,4 @@
-package com.xizt;
+package com.xizt.proxy;
 
 public interface UserService {
     void save();

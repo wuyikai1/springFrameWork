@@ -1,4 +1,4 @@
-package com.xizt;
+package com.xizt.proxy;
 
 public class AccountServiceImpl implements AccountService{
     @Override
